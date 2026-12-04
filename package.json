@@ -24,7 +24,7 @@
     "@storyblok/app-extension-auth": "1.0.2",
     "@storyblok/mui": "0.3.1",
     "dayjs": "1.11.18",
-    "next": "16.4.0",
+    "next": "16.5.0",
     "react": "19.2.6",
     "react-dom": "19.2.6",
     "sass": "1.105.1",
@@ -37,7 +37,6 @@
     "@types/react-dom": "19.2.1"
   },
   "overrides": {
-    "sharp": "0.35.3",
-    "postcss": "8.5.23"
+    "sharp": "0.35.5"
   }
 }
